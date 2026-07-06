@@ -1,0 +1,40 @@
+---
+title: info 
+subtitle: bergen GPT stories frontend
+date: '`r format(Sys.time())`'
+bibliography: rettberg.bib
+nocite: '@*'
+format:
+  html:
+    # css: poster_grid.css
+    # css: poster.css
+    theme: Cosmo
+    toc: false
+    self-contained: false
+    embed-resources: true
+    format-links: false
+  # format:
+  markdown_github: default
+freeze: false
+---
+
+
+
+```{r,echo=F,eval=T}
+print("engine on...")
+#cat("snc: font 0.65")
+#val <- quarto::quarto_metadata$get("meta")
+#meta <- knitr::metadata
+#params <- meta
+#val<-params$arkiv
+```
+
+```{r,echo=F,eval=F}
+t<-read.csv("../visite/front.csv")
+knitr::kable(t[1:4,])
+
+```
+
+
+{{< include _about-git.md >}}
+
